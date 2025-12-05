@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+
+h2{
+  font-family: "Rubik Mono One", monospace;
+}
+
+.big-heading {
+  font-family: "Rubik Mono One", monospace;
+  font-size: 40px;
+  text-shadow: 5px 5px #000000;
+  color:#CD212A;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+}
+
+.button {
+  font-family: "Rubik Mono One", monospace;
+  background-color:#CD212A;
+  border: 2px solid black;
+  border-radius: 5px;
+  color: white;
+  padding: 25px 50px;
+  text-align: center;
+  font-size: 20px;
+  opacity: 1;
+  transition: 0.3s;
+  display: inline-block;
+  position:absolute;
+  text-decoration: none;
+  cursor: pointer;
+  z-index:3;
+  top:65px;
+ right:10px;
+}
+
+.button:hover {
+  background-color:#ff8e94;
+}
+
+.bridge {
+  height: 102vh;
+}
+
+.order{
+  text-align:center;
+}
+
+form {
+  border: 2px solid black;
+  width: 35%;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+
+#submit:hover{
+  background-color:black;
+  color:white;
+  text-decoration: underline;
+}
+
+#reset:hover{
+  background-color:black;
+  color:white;
+  text-decoration: underline;
+}
+
+.output{
+  background-color:black;
+  color:white;
+  width: 35%;
+  margin-left:auto;
+  margin-right:auto;
+  border-radius:4px;
+  font-family: Helvetica, sans-serif;
+}
+
+.menu{
+  text-align:center;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "DM Serif Display", serif;
+    background-color:white;
+
+  }
+  
+h2, p {
+  margin: 10px;
+}
+  
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #008C45;
+      }
+  
+      ul li {
+        float: left;
+      }
+  
+      ul li a {
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+  
+      ul li a:hover {
+        background-color: #00a251;
+      }
+
+      ul li a:active {
+        background-color: #00743a;
+      }
+
+      .output{
+        background-color:black;
+        color:white;
+        width: 35%;
+        margin-left:auto;
+        margin-right:auto;
+        border-radius:4px;
+        font-family: Helvetica, sans-serif;
+      }
+
+      .image{
+        height:90vh;
+      }
